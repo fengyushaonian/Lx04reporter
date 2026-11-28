@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-28",
-  "latest": { "versionCode": 45, "versionName": "1.15.7" },
-  "changelog": "1.15.7\n· 顶部 7 个页码圆点支持自动隐藏（设置 → 外观）\n· 设置里新增「检查更新」\n· ",
+  "latest": { "versionCode": 45, "versionName": "1.15.8" },
+  "changelog": "1.15.8\n· 顶部 7 个页码圆点支持自动隐藏（设置 → 外观）\n· 设置里新增「检查更新」\n ",
   "rules": []
 }
